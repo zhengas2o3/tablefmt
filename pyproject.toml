@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tablefmt"
+version = "1.0.0"
+description = "Zero-dependency CSV, TSV and JSON table formatter"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+tablefmt = "tablefmt.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tablefmt*"]
